@@ -1,0 +1,10 @@
+[project]
+name = "airflow-dag-pratica-complexa"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "apache-airflow>=3.2.1",
+    "apache-airflow-providers-postgres>=6.6.3",
+]
